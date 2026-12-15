@@ -27,7 +27,7 @@ Using switched 3.5mm jacks, Nimbu internally cross-patches two complementary fee
 
 ## Signal Flow & Circuit Architecture
 
-![Nimbu Signal Flow Diagram](1796821320734.png)
+![Nimbu Signal Flow Diagram](Nimbu_flowchart_15122026.png)
 
 Nimbu uses **3.5mm right-angle switched TRS jacks (`PJ-324` / `PJ-324M`)**, wired for mono TS operation (Tip `T`, Tip-Switch `TN`, and Sleeve `S`; Ring `R` and Ring-Switch `RN` unconnected). Each input jack's normalled tip pin (`TN`) disconnects automatically when a plug is inserted.
 
